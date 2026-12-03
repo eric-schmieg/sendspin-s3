@@ -4,7 +4,7 @@ ESPHome-based Sendspin audio player firmware for ESP32-S3 with an external I2S D
 
 ## Firmware Installers
 
-Flash directly from Chrome, Edge, or Opera over USB (no tools required):
+Flash directly from your browser over USB (no tools required):
 
 <table>
   <tr>
@@ -20,7 +20,7 @@ Flash directly from Chrome, Edge, or Opera over USB (no tools required):
 ### Flashing & Wi-Fi Setup
 
 1. Connect the device to your computer via USB.
-2. Open https://eric-schmieg.github.io/sendspin-s3/ in Chrome or Edge and click **Connect** (or **Install**).
+2. Open https://eric-schmieg.github.io/sendspin-s3/ in your browser and click **Connect** (or **Install**).
 3. Select the USB serial port and confirm installation.
 4. Once flashing finishes, configure your Wi-Fi credentials directly in the browser via **Improv Serial**.
    - If you skip Wi-Fi setup over USB, the device starts a fallback Wi-Fi hotspot (`Sendspin S3 ...`) with a captive portal so you can enter your Wi-Fi credentials from a phone or laptop.
