@@ -2,11 +2,20 @@
 
 ESPHome-based Sendspin audio player firmware for ESP32-S3 with an external I2S DAC and onboard WS2812 RGB status LED.
 
-## Web Installer
+## Firmware Installers
 
 Flash directly from Chrome, Edge, or Opera over USB (no tools required):
 
-- **Installer page:** https://eric-schmieg.github.io/sendspin-s4/
+<table>
+  <tr>
+    <th>Device / Configuration</th>
+    <th>Installer</th>
+  </tr>
+  <tr>
+    <td><strong>Sendspin S4</strong></td>
+    <td><a href="https://eric-schmieg.github.io/sendspin-s4/"><img src="https://img.shields.io/badge/FLASH-FIRMWARE-ff6b00?style=for-the-badge&labelColor=111827" alt="Open Installer"></a></td>
+  </tr>
+</table>
 
 ### Flashing & Wi-Fi Setup
 
