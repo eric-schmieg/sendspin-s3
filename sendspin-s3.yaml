@@ -1,6 +1,6 @@
 substitutions:
-  name: sendspin-s4
-  friendly_name: Sendspin S4
+  name: sendspin-s3
+  friendly_name: Sendspin S3
   media_sample_rate: 48000
   startup_sound_file: Home_Connected
 
@@ -23,7 +23,7 @@ esphome:
   min_version: 2026.10.0
   name_add_mac_suffix: true
   project:
-    name: eric-schmieg.sendspin_s4
+    name: eric-schmieg.sendspin_s3
     version: "2026.10.0"
 
 esp32:

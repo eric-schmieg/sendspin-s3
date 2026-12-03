@@ -38,8 +38,8 @@ jobs:
       - name: Generate site
         shell: bash
         run: |
-          uvx ewt-gen sendspin-s4.yaml \
-            --title "Sendspin S4" \
+          uvx ewt-gen sendspin-s3.yaml \
+            --title "Sendspin S3" \
             --output _site \
             --publish-url "${{ steps.pages.outputs.base_url }}" \
             --fw-version "${{ steps.version.outputs.value }}"
